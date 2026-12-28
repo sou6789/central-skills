@@ -198,6 +198,6 @@ mklink /J "C:\Users\Administrator\.claude\skills\技能名" "C:\Users\Administra
 **当前技能数量：95**
 
 > 最后更新：2026-12-12
-> 维护者：@dqtx760
+> 维护者：sou6789
 
 
